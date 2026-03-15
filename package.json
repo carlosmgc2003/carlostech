@@ -1,7 +1,7 @@
 {
   "name": "carlostech",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -11,6 +11,7 @@
   "dependencies": {
     "@astrojs/vercel": "^9.0.4",
     "@tailwindcss/vite": "^4.2.1",
+    "@vercel/analytics": "^2.0.1",
     "astro": "^5.17.1",
     "tailwindcss": "^4.2.1"
   }

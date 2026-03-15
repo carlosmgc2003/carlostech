@@ -7,7 +7,11 @@ import vercel from '@astrojs/vercel';
 export default defineConfig({
   site: 'https://carlostech.net.ar',
   output: 'server',
-  adapter: vercel(),
+  adapter: vercel({
+    webAnalytics: {
+      enabled: true,
+    },
+  }),
   vite: {
     plugins: [tailwindcss()]
   }
