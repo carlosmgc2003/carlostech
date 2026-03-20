@@ -3,6 +3,7 @@ import "../styles/global.css";
 import { siteConfig } from "../config/site";
 import { t } from "../i18n";
 import type { Locale } from "../i18n";
+import SpeedInsights from "@vercel/speed-insights/astro";
 
 interface Props {
   locale: Locale;
@@ -94,6 +95,9 @@ const jsonLd = {
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+    <!-- Vercel Speed Insights -->
+    <SpeedInsights />
   </head>
   <body>
     <!-- Interactive particle background -->
